@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6a2c91"><title>VidaAnimal | Clientes</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="js/almacenamiento.js" defer></script><script src="js/clientes.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><img src="img/logo-vidaanimal.png" alt="VidaAnimal Clínica Veterinaria"></a>
+    <nav class="main-nav"><a href="index.html">Inicio</a><a class="active" href="clientes.html">Clientes</a></nav>
+    <span class="user-chip"><span class="user-avatar">R</span> Recepción</span>
+  </header>
+  <main class="page-shell">
+    <section class="page-heading">
+      <div><span class="eyebrow">GESTIÓN DE CLIENTES</span><h1>Directorio de clientes</h1><p>Consulta la información de los propietarios registrados en la clínica.</p></div>
+      <div class="heading-paw" aria-hidden="true">🐾</div>
+    </section>
+    <section class="directory-panel">
+      <div class="directory-toolbar">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="busqueda" type="search" placeholder="Buscar por nombre, apellido, teléfono o correo..." autocomplete="off"></label>
+        <a class="btn btn-primary" href="nuevo-cliente.html"><span>＋</span> Añadir cliente</a>
+      </div>
+      <div class="directory-meta"><span id="contador">Clientes registrados</span><span class="meta-dot">●</span></div>
+      <div id="mensaje" class="inline-message" role="status" aria-live="polite"></div>
+      <div id="lista-clientes" class="client-grid" aria-live="polite"></div>
+      <div class="directory-bottom"><span id="resumen"> </span><div id="paginacion" class="pagination"></div></div>
+    </section>
+  </main>
+  <footer class="site-footer"><strong>VidaAnimal</strong> · Cuidamos de quienes forman parte de tu familia · <span>Innova Teams</span></footer>
+</body>
+</html>
